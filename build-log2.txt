@@ -1,0 +1,2 @@
+﻿lib/mongodb.ts(16,21): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+lib/mongodb.ts(19,19): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
